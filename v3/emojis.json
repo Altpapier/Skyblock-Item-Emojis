@@ -87538,5 +87538,17 @@
       "name": "1msACxy4CwWvhL0F",
       "animated": true
     }
+  },
+  "660bf7decb7ece1cfd94535467fec598225ae2f51d0c53d6914dc0124ddb7c96": {
+    "normal": {
+      "id": "1576320942680842260",
+      "name": "BoXJYMuAPGj3Vt5E",
+      "animated": false
+    },
+    "enchanted": {
+      "id": "1576320942542426179",
+      "name": "4IIpyaDTf0vO0Zti",
+      "animated": true
+    }
   }
 }
