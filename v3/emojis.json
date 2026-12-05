@@ -87718,5 +87718,17 @@
       "name": "O76hB70yZR0lQemC",
       "animated": true
     }
+  },
+  "193a3f5b055f4893dfe7d27781cbdb3babd7cf79f9d2b09b8309544b86deb171": {
+    "normal": {
+      "id": "1578857668032864387",
+      "name": "YLhp7Pnu70jlZR2U",
+      "animated": false
+    },
+    "enchanted": {
+      "id": "1578857668100104265",
+      "name": "4WR5MQuVMRZ0IAy3",
+      "animated": true
+    }
   }
 }
