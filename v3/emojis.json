@@ -88930,5 +88930,17 @@
       "name": "I2znBS5wEtCN2y0I",
       "animated": true
     }
+  },
+  "9bcdc1e6fcd1fd3fee482bdaf68a28eee70601704f6ee65a39a417ac4a1034a1": {
+    "normal": {
+      "id": "1580353309695418418",
+      "name": "24UglVxRraTSudJT",
+      "animated": false
+    },
+    "enchanted": {
+      "id": "1580353310035288185",
+      "name": "9c6WBEueG13opDVp",
+      "animated": true
+    }
   }
 }
